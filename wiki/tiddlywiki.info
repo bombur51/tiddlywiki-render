@@ -1,0 +1,7 @@
+{
+  "description": "My TiddlyWiki",
+  "plugins": [
+    "tiddlywiki/tiddlyweb",
+    "tiddlywiki/filesystem"
+  ]
+}
